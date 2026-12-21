@@ -6,5 +6,5 @@ Per vedere il codice completo scarica lo ZIP qui nella repo: dentro ci sono lo s
 
 - **Univariata (AMZN):** test di Cochrane su p_t, modelli con media costante o ARMA, innovazioni normali o t di Student e varianza GARCH, GJR-GARCH ed EGARCH.
 - **Multivariata (5 titoli):** confronto tra DCC e RiskMetrics (lambda = 0,06) su varianze, covarianze e correlazioni, più copula t di Student su (y_1t, y_2}) con correlazione e dipendenza di coda.
-- **Previsione *out-of-sample*:** finestra mobile $T = 3000 (ristima ogni 22 sedute) su VaR (5%) e varianza, con check loss, QLIKE, MSFE e test di Diebold–Mariano (kernel di Bartlett).
+- **Previsione *out-of-sample*:** finestra mobile T = 3000 (ristima ogni 22 sedute) su VaR (5%) e varianza, con check loss, QLIKE, MSFE e test di Diebold–Mariano (kernel di Bartlett).
 - **File:** lo ZIP con codice, funzioni e grafici;
